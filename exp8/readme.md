@@ -141,13 +141,16 @@ Run all scripts sequentially from the root directory of the repository:
 > *Place your captured screenshots inside the `screenshots/` directory:*
 
 * **GPU Check, Autocast Verification & Standalone Runs (`step0` – `step3`)**
-  ![GPU Check and Standalone Runs](screenshots/Screenshot%20(3).jpg)
+  <img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/15966913-85a5-4184-beef-bb0177f4ae35" />
+
 
 * **Batch Size Sweep Execution (`step4_batch_sweep.py`)**
-  ![Batch Sweep Execution](screenshots/Screenshot%20(4).jpg)
+ <img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/9d982e75-aa5a-4286-b3f6-0920e0a77c6f" />
+
 
 * **Final Summary & Comparison Output (`step5_compare.py`)**
-  ![Final Comparison Summary](screenshots/Screenshot%20(5).png)
+ <img width="1920" height="1080" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/3c4e873b-fde9-4860-8c48-65f70fb67400" />
+
 
 ---
 
