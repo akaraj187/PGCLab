@@ -14,7 +14,7 @@ Implement and test neural-network operations using custom CUDA kernels, then com
 > The commands below reflect the Windows setup used for this experiment. The `sm_89` target was used successfully on the test system.
 
 ## Repository contents
-- `neural_network.cu` – CUDA and CPU implementation (add this source file from your experiment folder).
+- `neural_network.cu` – CUDA and CPU implementation (not included in this repository).
 - `README.md` – experiment description, setup, commands, results, and screenshots.
 - `.gitignore` – excludes generated executables and build artifacts.
 - `ss/` – setup and execution screenshots.
@@ -114,10 +114,6 @@ The complete measurement table is also available in [`results/performance_result
 ### Neural network execution
 ![Neural network run 1](ss/07_neural_network_run1.png)
 ![Neural network run 2](ss/08_neural_network_run2.png)
-![Neural network run 3 output rendered from the console text supplied](ss/09_neural_network_run3_output_rendered.png)
-![Neural network run 4 output rendered from the console text supplied](ss/10_neural_network_run4_output_rendered.png)
-
-> Note: Runs 3 and 4 above are terminal-style images recreated from the console output pasted into the chat, not direct screen captures. Replace them with original terminal screenshots if your submission specifically requires unedited screenshots.
 
 ## Conclusion
 The neural-network operations were implemented and tested successfully using CUDA. The CPU and GPU forward-pass outputs matched within the program's tolerance. The measurements demonstrate the GPU's speed advantage for the tested workload, while also showing that host/device transfer overhead affects end-to-end performance.
